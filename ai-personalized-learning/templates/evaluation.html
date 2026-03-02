@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h3>Concept-Based Adaptive Evaluation</h3>
+
+<form method="POST" action="/submit">
+
+{% for q in questions %}
+<div class="card mt-3 p-3">
+    <h5>{{ q.question }}</h5>
+
+    {% for option in q.options %}
+        <div>
+            <input type="radio" name="{{ q.id }}" value="{{ option }}" required>
+            {{ option }}
+        </div>
+    {% endfor %}
+</div>
+{% endfor %}
+
+<button class="btn btn-success mt-4 w-100">Submit Evaluation</button>
+
+</form>
+
+{% endblock %}

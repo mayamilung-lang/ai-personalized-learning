@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2 class="text-center">AI-Driven Personalized Learning System</h2>
+
+<form method="POST" action="/start" class="mt-4">
+    <input type="text" name="name" class="form-control mt-2" placeholder="Enter Name" required>
+    <input type="text" name="department" class="form-control mt-2" placeholder="Department" required>
+
+    <select name="level" class="form-control mt-2">
+        <option value="Beginner">Beginner</option>
+        <option value="Intermediate">Intermediate</option>
+        <option value="Advanced">Advanced</option>
+    </select>
+
+    <button class="btn btn-primary mt-3 w-100">Start Evaluation</button>
+</form>
+
+{% endblock %}

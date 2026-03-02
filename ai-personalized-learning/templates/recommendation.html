@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h3>Personalized Remedial Recommendation</h3>
+
+<ul class="list-group mt-4">
+    {% for concept in weak_concepts %}
+    <li class="list-group-item">
+        <strong>{{ concept }}</strong> – Review this concept with practice exercises.
+    </li>
+    {% endfor %}
+</ul>
+
+{% endblock %}
